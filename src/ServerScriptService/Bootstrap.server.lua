@@ -15,6 +15,22 @@ if not roundState then
     roundState.Parent = remotes
 end
 
+-- Create a visible objective marker on a fresh Baseplate so the first test can run.
+if not workspace:FindFirstChild("CaptureZone", true) then
+    local zone = Instance.new("Part")
+    zone.Name = "CaptureZone"
+    zone.Shape = Enum.PartType.Cylinder
+    zone.Size = Vector3.new(1, 56, 56)
+    zone.CFrame = CFrame.new(0, 1, 0) * CFrame.Angles(0, 0, math.rad(90))
+    zone.Anchored = true
+    zone.CanCollide = false
+    zone.CanTouch = false
+    zone.Material = Enum.Material.Neon
+    zone.Color = Color3.fromRGB(65, 160, 230)
+    zone.Transparency = 0.65
+    zone.Parent = workspace
+end
+
 local TeamService = require(script.Parent.Services.TeamService)
 local RoundService = require(script.Parent.Services.RoundService)
 local ObjectiveService = require(script.Parent.Services.ObjectiveService)
