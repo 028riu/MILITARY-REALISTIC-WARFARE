@@ -146,3 +146,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Đề xuất chuyển hướng toàn bộ quy trình phát triển dự án hiện tại sang một AI thực hiện phần xây dựng dự án. Phân công vai trò: trợ lý sẽ suy nghĩ, phân tích và lên ý tưởng; người dùng sẽ kiểm tra, đánh giá kết quả. Người dùng yêu cầu chưa viết prompt cho Google AI Studio; trước mắt chỉ xác nhận định hướng và cập nhật nhật ký cuộc trò chuyện.
 - **Trợ lý:** Xác nhận đã hiểu định hướng mới. Tạm dừng việc soạn prompt và chưa thay đổi mã nguồn, cấu trúc hoặc tài nguyên game. Bước tiếp theo chỉ bắt đầu khi người dùng yêu cầu; khi đó sẽ tổng hợp toàn bộ trạng thái dự án hiện tại, mục tiêu game sinh tồn lấy cảm hứng từ thể loại DROPZONE, các công cụ đang dùng, những phần đã tạo và những phần chưa kiểm thử để chuẩn bị prompt đầy đủ cho Google AI Studio.
+
+
+### 2026-12-29 (UTC+07:00) — Bắt đầu thiết lập Google AI Studio
+
+- **Người dùng:** Yêu cầu bắt đầu thiết lập Google AI Studio để chuyển quy trình xây dựng dự án game sang AI hỗ trợ triển khai.
+- **Trợ lý:** Kiểm tra tài liệu Google AI Studio hiện hành. Xác định Build mode có thể tạo và quản lý nhiều tệp nhưng tập trung vào ứng dụng web/Android; không phải môi trường Roblox Studio chuyên dụng. Vì vậy cần thiết lập cẩn thận, không khởi tạo nhầm một ứng dụng web thay cho dự án Roblox. Hướng dẫn bước đầu là đăng nhập Google AI Studio, chưa tạo app, chưa nhập prompt và chưa kết nối repo; chờ người dùng xác nhận giao diện đang thấy để chọn đúng quy trình tiếp theo.
