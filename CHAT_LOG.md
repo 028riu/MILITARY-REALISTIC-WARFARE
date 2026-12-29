@@ -152,3 +152,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Yêu cầu bắt đầu thiết lập Google AI Studio để chuyển quy trình xây dựng dự án game sang AI hỗ trợ triển khai.
 - **Trợ lý:** Kiểm tra tài liệu Google AI Studio hiện hành. Xác định Build mode có thể tạo và quản lý nhiều tệp nhưng tập trung vào ứng dụng web/Android; không phải môi trường Roblox Studio chuyên dụng. Vì vậy cần thiết lập cẩn thận, không khởi tạo nhầm một ứng dụng web thay cho dự án Roblox. Hướng dẫn bước đầu là đăng nhập Google AI Studio, chưa tạo app, chưa nhập prompt và chưa kết nối repo; chờ người dùng xác nhận giao diện đang thấy để chọn đúng quy trình tiếp theo.
+
+
+### 2026-12-29 (UTC+07:00) — Chọn model trong Google AI Studio
+
+- **Người dùng:** Muốn hướng dẫn nhanh nên chọn mô hình nào và nhấn ở đâu trong Google AI Studio.
+- **Trợ lý:** Hướng dẫn chọn model Flash mới nhất đang được hiển thị trong Build mode; vào Build → biểu tượng Settings/gear → mục chọn model cho chat. Giải thích nếu Gemini Pro không xuất hiện thì không cần tìm cách bật, vì model selector của Build có thể chỉ cung cấp Flash; Playground có danh sách model khác. Nhắc chưa nhập prompt game ở bước này.
