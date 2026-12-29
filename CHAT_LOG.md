@@ -83,3 +83,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Báo rằng sau khi dán đoạn lệnh quét cây đối tượng vào Roblox Studio và nhấn nút chạy thì không thấy kết quả hiển thị.
 
 **Trợ lý:** Chưa xác định được lệnh chạy ở đúng Thanh lệnh hay trong cửa sổ Script, hoặc cửa sổ Đầu ra có đang mở/lọc kết quả hay không. Hướng dẫn kiểm tra tối thiểu bằng lệnh `print("TEST")` trong Thanh lệnh và mở Xem → Đầu ra; sau khi xác nhận kiểm tra in hoạt động mới chạy lại lệnh quét. Không thay đổi dữ liệu game.
+
+
+### 2026-12-29 15:38:59 (UTC+07:00)
+
+**Người dùng:** Báo rằng đã nhấn nút chạy trong Roblox Studio nhưng không thấy kết quả; nhắc cập nhật nhật ký CHAT_LOG.md trên GitHub.
+
+**Trợ lý:** Giải thích rằng đoạn lệnh phải được chạy trong Thanh lệnh (Command Bar), không phải nút Chạy thử/Play của Studio. Hướng dẫn nhấn Enter trong Command Bar, mở tab Xem > Đầu ra, kiểm tra thông báo lỗi màu đỏ nếu có. Cung cấp cách kiểm tra đơn giản bằng `print("COMMAND BAR OK")`; yêu cầu gửi ảnh khu vực Thanh lệnh và Đầu ra nếu vẫn không thấy.
