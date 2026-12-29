@@ -134,3 +134,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Yêu cầu tiếp tục công việc và nạp nội dung `CHAT_LOG.md` từ nhánh `main` của repository `028riu/MILITARY-REALISTIC-WARFARE`.
 - **Trợ lý:** Đã đọc toàn bộ nhật ký hiện có. Khôi phục ngữ cảnh về Rojo 7.8.1, cấu hình ánh xạ hiện tại, place zombie cũ đã được yêu cầu dọn, và định hướng phát triển game sinh tồn lấy cảm hứng từ DROPZONE. Bước kế tiếp được đề xuất là dựng blockout bản đồ và hệ thống vòng trận; chưa chỉnh sửa mã nguồn hoặc place trong lượt này.
+
+
+### 2026-12-29 15:52+ (UTC+07:00) — Nghiên cứu và tạo bản đồ blockout
+
+- **Người dùng:** Yêu cầu nghiên cứu và dựng bản đồ cho game sinh tồn.
+- **Trợ lý:** Tham khảo tài liệu Roblox Creator Hub về Terrain Editor, tạo địa hình và Instance Streaming. Kiểm tra cấu hình Rojo hiện tại và xác nhận Workspace chưa được ánh xạ, vì vậy không thêm map vào cây Rojo để tránh ảnh hưởng tài nguyên Studio hiện có. Tạo `tools/MapBuilder.command.lua` — script Command Bar tạo riêng `Workspace.MRW_Island` với đảo blockout khoảng 1.900 × 1.900 studs, đường chính và sáu khu vực (Central Town, North Airfield, East Port, South Industrial, West Forest, SouthEast Campus), các công trình khối, cây, đồi placeholder, nhãn khu vực và điểm spawn thử. Tạo `docs/MAP_DESIGN.md` mô tả kích thước, khu vực và các giai đoạn hoàn thiện. Script dừng an toàn nếu thư mục MRW_Island đã tồn tại; không xóa Workspace hoặc Terrain. Đã commit hai tệp lên main. Chưa chạy trong Roblox Studio; cần người dùng chạy Command Bar ở Edit mode và kiểm tra kết quả/Output trước khi tiếp tục chi tiết hóa.
