@@ -27,3 +27,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Đã clone thành công repository `028riu/MILITARY-REALISTIC-WARFARE` vào `C:\Users\Kiều Lâm Hoàng\MILITARY-REALISTIC-WARFARE`; lệnh `ls` xác nhận có thư mục `src`, `.gitignore`, `default.project.json` và `README.md`.
 
 **Trợ lý:** Xác nhận bước clone thành công và hướng dẫn thêm Rojo vào cấu hình Rokit, sau đó cài công cụ bằng `rokit add rojo-rbx/rojo` và `rokit install`. Chờ kết quả để kiểm tra phiên bản Rojo trước khi cài plugin Roblox Studio.
+
+
+### 2026-12-29 15:18:47 (UTC+07:00)
+
+**Người dùng:** Chạy `rokit add rojo-rbx/rojo` trong thư mục dự án; xác nhận tin cậy gói, nhưng Rokit báo chưa tìm thấy manifest và yêu cầu chạy `rokit init` tại thư mục gốc.
+
+**Trợ lý:** Giải thích dự án chưa có manifest Rokit; hướng dẫn chạy `rokit init`, sau đó thêm gói Rojo, cài đặt và kiểm tra phiên bản. Chưa thực hiện hoặc xác nhận các lệnh này trên máy người dùng.
