@@ -13,3 +13,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Chỉ đạo tạo nhật ký trao đổi trước khi tiếp tục các bước cài đặt Rojo.
 - **Trợ lý:** Đã tạo `CHAT_LOG.md` trên nhánh `main`. Từ các lượt tiếp theo trong cuộc trò chuyện này, sẽ cập nhật tóm tắt cả lời người dùng và phản hồi của trợ lý, kèm thời gian Việt Nam khi có thể xác định chính xác.
+
+
+### 2026-12-29 15:17:34 (UTC+07:00)
+
+**Người dùng:** Xác nhận tiếp tục công việc đã tạm dừng sau khi tạo file nhật ký; ngữ cảnh hiện tại là thiết lập Rojo cho dự án Roblox.
+
+**Trợ lý:** Tiếp tục từ bước tải repository về máy Windows. Hướng dẫn người dùng clone repository, xác nhận thư mục đã có, rồi mới cài Rojo bằng Rokit; thực hiện từng bước và chờ kết quả trước khi chuyển bước tiếp theo.
