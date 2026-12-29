@@ -62,3 +62,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Xác nhận đã chấp nhận danh sách file trong plugin; Rojo 7.8.1 hiện tên dự án MILITARY-REALISTIC-WARFARE, trạng thái kết nối localhost:34872 và nút Disconnect.
 
 **Trợ lý:** Xác nhận plugin đã kết nối thành công với Rojo server. Giải thích bước tiếp theo là kiểm tra các script trong Explorer dưới ReplicatedStorage, ServerScriptService và StarterPlayer; lưu ý các script đang được quản lý từ thư mục src và thay đổi trong Studio có thể bị ghi đè bởi lần đồng bộ từ file. Yêu cầu gửi ảnh/cây Explorer để xác minh ánh xạ trước khi chỉnh sửa hoặc mở rộng dự án.
+
+
+### 2026-12-29 15:26 (UTC+07:00)
+
+**Người dùng:** Bổ sung cây đối tượng Roblox hiện tại: Workspace có Camera, Terrain, ZombieMap (gồm Checkpoint, HiddenSpawn, Villa), SpawnLocation và Baseplate; đồng thời liệt kê các dịch vụ cấp cao như Players, Lighting, ReplicatedStorage, ServerScriptService, StarterGui, StarterPlayer, Teams, SoundService và TextChatService. Yêu cầu đọc lại CHAT_LOG.md để nạp ngữ cảnh trước khi trả lời.
+
+**Trợ lý:** Đã đọc lại toàn bộ nhật ký. Xác nhận danh sách người dùng gửi là cây đối tượng hiện có trong Roblox Studio, không phải danh sách file Luau do Rojo ánh xạ. Giải thích cấu hình hiện tại chỉ ánh xạ ReplicatedStorage, ServerScriptService và StarterPlayer; Workspace và bản đồ ZombieMap chưa được đưa vào Rojo. Đề xuất kiểm tra cấu trúc script đã đồng bộ trước, sau đó mới quyết định cách đưa Workspace/map vào quản lý mà không làm mất nội dung hiện có.
