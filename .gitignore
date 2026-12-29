@@ -1,0 +1,6 @@
+# Roblox Studio local files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
