@@ -90,3 +90,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Báo rằng đã nhấn nút chạy trong Roblox Studio nhưng không thấy kết quả; nhắc cập nhật nhật ký CHAT_LOG.md trên GitHub.
 
 **Trợ lý:** Giải thích rằng đoạn lệnh phải được chạy trong Thanh lệnh (Command Bar), không phải nút Chạy thử/Play của Studio. Hướng dẫn nhấn Enter trong Command Bar, mở tab Xem > Đầu ra, kiểm tra thông báo lỗi màu đỏ nếu có. Cung cấp cách kiểm tra đơn giản bằng `print("COMMAND BAR OK")`; yêu cầu gửi ảnh khu vực Thanh lệnh và Đầu ra nếu vẫn không thấy.
+
+
+### 2026-12-29 (UTC+07:00)
+
+**Người dùng:** Làm rõ rằng vấn đề là không tìm thấy cửa sổ Output/Đầu ra trong Roblox Studio tiếng Việt; gửi liên kết ảnh chụp Studio trên GitHub để trợ lý xem.
+
+**Trợ lý:** Đã nhận liên kết ảnh và đang kiểm tra giao diện trong ảnh để chỉ đúng vị trí mở cửa sổ Đầu ra. Nếu ảnh không thể hiển thị/đọc được, sẽ nói rõ và yêu cầu tải ảnh trực tiếp vào cuộc trò chuyện.
