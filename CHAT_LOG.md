@@ -48,3 +48,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Xác nhận đã thấy plugin Rojo 7.8.1 trong Roblox Studio; giao diện plugin hiển thị localhost, cổng 34872 và nút Connect. Gửi cây Explorer hiện tại gồm Workspace, Camera, Terrain, ZombieMap, Checkpoint, HiddenSpawn, Villa và SpawnLocation.
 
 **Trợ lý:** Hướng dẫn bước tiếp theo là khởi động Rojo server từ thư mục repository bằng `rojo serve`, giữ cửa sổ PowerShell mở, rồi nhấn Connect trong plugin Roblox Studio để kết nối tới localhost:34872. Chưa xác nhận kết nối đã thành công.
+
+
+### 2026-12-29 15:23:16 (UTC+07:00)
+
+**Người dùng:** Chạy `rojo serve` thành công trong thư mục repository; terminal xác nhận Rojo server đang lắng nghe tại `localhost:34872`.
+
+**Trợ lý:** Xác nhận server đã chạy. Hướng dẫn quay lại Roblox Studio và nhấn Connect trong plugin Rojo với localhost:34872; giữ PowerShell mở và báo lại trạng thái kết nối. Nhắc rằng cấu hình hiện tại không ánh xạ Workspace, nên các đối tượng Workspace như ZombieMap không nằm trong phạm vi đồng bộ của cấu hình Rojo này.
