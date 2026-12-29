@@ -76,3 +76,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Gửi danh sách các đối tượng đang thấy trong Explorer gồm Workspace, Camera, Terrain, ZombieMap (Checkpoint, HiddenSpawn, Villa), SpawnLocation, Baseplate và các service Roblox; yêu cầu đọc lại `CHAT_LOG.md` trên nhánh `main` để nạp lại ngữ cảnh dự án.
 
 **Trợ lý:** Đã đọc lại nhật ký và kiểm tra cấu hình Rojo cùng các tệp Luau hiện có trên GitHub. Xác nhận Rojo chỉ ánh xạ `ReplicatedStorage`, `ServerScriptService` và `StarterPlayer`, không ánh xạ `Workspace`; vì vậy bản đồ ZombieMap hiện có trong Studio không bị cấu hình Rojo quản lý. Hướng dẫn mở rộng ba service được ánh xạ để xác minh các thư mục và script đã đồng bộ trước khi phát triển tiếp.
+
+
+### 2026-12-29 15:26 (UTC+07:00)
+
+**Người dùng:** Báo rằng sau khi dán đoạn lệnh quét cây đối tượng vào Roblox Studio và nhấn nút chạy thì không thấy kết quả hiển thị.
+
+**Trợ lý:** Chưa xác định được lệnh chạy ở đúng Thanh lệnh hay trong cửa sổ Script, hoặc cửa sổ Đầu ra có đang mở/lọc kết quả hay không. Hướng dẫn kiểm tra tối thiểu bằng lệnh `print("TEST")` trong Thanh lệnh và mở Xem → Đầu ra; sau khi xác nhận kiểm tra in hoạt động mới chạy lại lệnh quét. Không thay đổi dữ liệu game.
