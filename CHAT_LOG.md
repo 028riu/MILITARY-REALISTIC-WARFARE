@@ -122,3 +122,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Xác nhận dọn tài nguyên zombie và hỏi bước tiếp theo để làm game sinh tồn giống DROPZONE.
 - **Trợ lý:** Xác định DROPZONE trên Roblox là kiểu battle royale: sảnh chờ, máy bay/điểm đáp, nhặt trang bị, vùng an toàn thu hẹp, phương tiện và chơi đội. Đề xuất xây dựng phiên bản sinh tồn cạnh tranh an toàn, tập trung vào bản đồ, loot vật phẩm sinh tồn, vùng an toàn, nhiệm vụ và hồi sinh; không triển khai hướng dẫn hệ thống vũ khí/giao tranh. Bước đầu là chốt vòng lặp trận đấu và dựng map blockout trước khi viết hệ thống.
+
+
+### 2026-12-29 15:52 (UTC+07:00) — Nạp lại nhật ký dự án
+
+- **Người dùng:** Yêu cầu tiếp tục phát triển game và đọc/nạp lại `CHAT_LOG.md` từ nhánh `main` của repository `028riu/MILITARY-REALISTIC-WARFARE`.
+- **Trợ lý:** Đã tải và đọc nội dung `CHAT_LOG.md` trên `main`. Khôi phục ngữ cảnh thiết lập Rojo 7.8.1, cấu hình chỉ ánh xạ ReplicatedStorage/ServerScriptService/StarterPlayer, cấu trúc place zombie cũ, cảnh báo Infinite yield, yêu cầu xóa tài nguyên zombie và định hướng game sinh tồn kiểu DROPZONE. Nhật ký hiện chưa xác nhận người dùng đã thực thi lệnh xóa tài nguyên; chỉ ghi nhận trợ lý đã cung cấp lệnh. Cần xác minh trạng thái Studio trước khi dựa vào giả định rằng place đã được dọn sạch.
