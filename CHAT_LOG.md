@@ -158,3 +158,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Muốn hướng dẫn nhanh nên chọn mô hình nào và nhấn ở đâu trong Google AI Studio.
 - **Trợ lý:** Hướng dẫn chọn model Flash mới nhất đang được hiển thị trong Build mode; vào Build → biểu tượng Settings/gear → mục chọn model cho chat. Giải thích nếu Gemini Pro không xuất hiện thì không cần tìm cách bật, vì model selector của Build có thể chỉ cung cấp Flash; Playground có danh sách model khác. Nhắc chưa nhập prompt game ở bước này.
+
+
+### 2026-12-29 (UTC+07:00) — Chọn Gemini Helium thay Hydrogen
+
+- **Người dùng:** Hỏi giữa hai model Helium và Hydrogen thì model nào thông minh hơn và phù hợp hơn cho dự án Roblox hiện tại.
+- **Trợ lý:** Đối chiếu tài liệu Google hiện hành. Khuyến nghị Gemini Helium: theo tài liệu Google, ở mức thinking mặc định Helium đạt mức intelligence ngang điểm cao nhất của Hydrogen nhưng dùng ít hơn 40% output tokens; hiệu quả hơn cho coding thường ngày, chỉnh sửa có mục tiêu và tác vụ agent nhiều bước. Hướng dẫn người dùng chọn Helium trong danh sách. Với các phần kiến trúc cực kỳ phức tạp, vẫn cần chia nhỏ yêu cầu và kiểm tra kết quả; không tuyên bố AI tự động hoàn tất game không cần kiểm duyệt.
