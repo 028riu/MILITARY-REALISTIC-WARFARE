@@ -1,0 +1,10 @@
+# Conversation Log
+
+Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý người dùng và phản hồi của trợ lý. Mỗi lượt trao đổi mới sẽ được ghi thành một mục riêng, kèm thời gian theo múi giờ Việt Nam (UTC+07:00). Đây là bản tóm tắt, không phải bản chép nguyên văn toàn bộ cuộc trò chuyện.
+
+## 2026-12-29
+
+### 15:05:24 (UTC+07:00) — Thiết lập nhật ký trao đổi
+
+- **Người dùng:** Yêu cầu ưu tiên tạo một tệp riêng trong repository để ghi lại nội dung trao đổi. Sau mỗi tin nhắn qua lại, cần tóm tắt lời người dùng và phản hồi của trợ lý, kèm thời gian chi tiết.
+- **Trợ lý:** Xác định sẽ tạo `CHAT_LOG.md` trên nhánh `main`, dùng múi giờ Việt Nam (UTC+07:00), ghi tóm tắt từng lượt trao đổi và không tự bịa thời gian cho các tin nhắn cũ.
