@@ -97,3 +97,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Làm rõ rằng vấn đề là không tìm thấy cửa sổ Output/Đầu ra trong Roblox Studio tiếng Việt; gửi liên kết ảnh chụp Studio trên GitHub để trợ lý xem.
 
 **Trợ lý:** Đã nhận liên kết ảnh và đang kiểm tra giao diện trong ảnh để chỉ đúng vị trí mở cửa sổ Đầu ra. Nếu ảnh không thể hiển thị/đọc được, sẽ nói rõ và yêu cầu tải ảnh trực tiếp vào cuộc trò chuyện.
+
+
+### 2026-12-29 (UTC+07:00)
+
+**Người dùng:** Mở menu “Kiểu Xem” trong Roblox Studio nhưng menu chỉ có các tùy chọn hiển thị viewport/lưới/giao diện, không có mục “Đầu ra”.
+
+**Trợ lý:** Đính chính hướng dẫn: menu “Kiểu Xem” mà người dùng đang mở không chứa cửa sổ Output. Hướng dẫn thử menu “Cửa Sổ” trên thanh menu trên cùng để tìm “Đầu ra” (Output); nếu không thấy, yêu cầu gửi ảnh menu “Cửa Sổ” đang mở.
