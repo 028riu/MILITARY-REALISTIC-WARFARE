@@ -116,3 +116,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Bỏ qua cảnh báo Infinite yield, tiếp tục làm game hiện tại và yêu cầu lệnh xóa toàn bộ tài nguyên của game zombie.
 - **Trợ lý:** Chuẩn bị lệnh Roblox Studio Command Bar để xóa có mục tiêu các tài nguyên zombie đã xác định trong Workspace, ReplicatedStorage, ServerScriptService, StarterPlayer, StarterPack và Lighting; giữ lại các tài nguyên không liên quan.
+
+
+### 2026-12-29 (UTC+07:00) — Định hướng gameplay kiểu DROPZONE
+
+- **Người dùng:** Xác nhận dọn tài nguyên zombie và hỏi bước tiếp theo để làm game sinh tồn giống DROPZONE.
+- **Trợ lý:** Xác định DROPZONE trên Roblox là kiểu battle royale: sảnh chờ, máy bay/điểm đáp, nhặt trang bị, vùng an toàn thu hẹp, phương tiện và chơi đội. Đề xuất xây dựng phiên bản sinh tồn cạnh tranh an toàn, tập trung vào bản đồ, loot vật phẩm sinh tồn, vùng an toàn, nhiệm vụ và hồi sinh; không triển khai hướng dẫn hệ thống vũ khí/giao tranh. Bước đầu là chốt vòng lặp trận đấu và dựng map blockout trước khi viết hệ thống.
