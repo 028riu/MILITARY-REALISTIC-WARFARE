@@ -140,3 +140,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Yêu cầu nghiên cứu và dựng bản đồ cho game sinh tồn.
 - **Trợ lý:** Tham khảo tài liệu Roblox Creator Hub về Terrain Editor, tạo địa hình và Instance Streaming. Kiểm tra cấu hình Rojo hiện tại và xác nhận Workspace chưa được ánh xạ, vì vậy không thêm map vào cây Rojo để tránh ảnh hưởng tài nguyên Studio hiện có. Tạo `tools/MapBuilder.command.lua` — script Command Bar tạo riêng `Workspace.MRW_Island` với đảo blockout khoảng 1.900 × 1.900 studs, đường chính và sáu khu vực (Central Town, North Airfield, East Port, South Industrial, West Forest, SouthEast Campus), các công trình khối, cây, đồi placeholder, nhãn khu vực và điểm spawn thử. Tạo `docs/MAP_DESIGN.md` mô tả kích thước, khu vực và các giai đoạn hoàn thiện. Script dừng an toàn nếu thư mục MRW_Island đã tồn tại; không xóa Workspace hoặc Terrain. Đã commit hai tệp lên main. Chưa chạy trong Roblox Studio; cần người dùng chạy Command Bar ở Edit mode và kiểm tra kết quả/Output trước khi tiếp tục chi tiết hóa.
+
+
+### 2026-12-29 (UTC+07:00) — Chuyển định hướng sang AI hỗ trợ xây dựng toàn bộ dự án
+
+- **Người dùng:** Đề xuất chuyển hướng toàn bộ quy trình phát triển dự án hiện tại sang một AI thực hiện phần xây dựng dự án. Phân công vai trò: trợ lý sẽ suy nghĩ, phân tích và lên ý tưởng; người dùng sẽ kiểm tra, đánh giá kết quả. Người dùng yêu cầu chưa viết prompt cho Google AI Studio; trước mắt chỉ xác nhận định hướng và cập nhật nhật ký cuộc trò chuyện.
+- **Trợ lý:** Xác nhận đã hiểu định hướng mới. Tạm dừng việc soạn prompt và chưa thay đổi mã nguồn, cấu trúc hoặc tài nguyên game. Bước tiếp theo chỉ bắt đầu khi người dùng yêu cầu; khi đó sẽ tổng hợp toàn bộ trạng thái dự án hiện tại, mục tiêu game sinh tồn lấy cảm hứng từ thể loại DROPZONE, các công cụ đang dùng, những phần đã tạo và những phần chưa kiểm thử để chuẩn bị prompt đầy đủ cho Google AI Studio.
