@@ -110,3 +110,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Gửi liên kết 028riu/tin-nh-n-h-t-l-t-t-i-l-n/1.md, là tệp chứa Output và cây Explorer được xuất từ Roblox Studio; nhắc tiếp tục cập nhật nhật ký dự án.
 - **Trợ lý:** Đã đọc tệp. Xác nhận Command Bar thực thi được vì Output có nhiều dòng COMMAND BAR OK. Phát hiện cảnh báo Infinite yield possible on ReplicatedStorage:WaitForChild("ZombieClientMain") tại ZombieClient, dòng 7; tuy nhiên cây Explorer được xuất sau đó đã có ReplicatedStorage.ZombieClientMain, nên cần kiểm tra thời điểm đồng bộ/khởi tạo và nội dung script trước khi kết luận module bị thiếu. Cây Explorer cho thấy place hiện có ZombieMap, các module zombie, ZombieServer, ZombieClient và nhiều Tool; cấu trúc này khác với bộ script khung đang được ánh xạ từ repository Rojo MILITARY-REALISTIC-WARFARE. Chưa chỉnh sửa hoặc xóa bất kỳ đối tượng nào.
+
+
+### 2026-12-29 (UTC+07:00) — Xóa tài nguyên game zombie
+
+- **Người dùng:** Bỏ qua cảnh báo Infinite yield, tiếp tục làm game hiện tại và yêu cầu lệnh xóa toàn bộ tài nguyên của game zombie.
+- **Trợ lý:** Chuẩn bị lệnh Roblox Studio Command Bar để xóa có mục tiêu các tài nguyên zombie đã xác định trong Workspace, ReplicatedStorage, ServerScriptService, StarterPlayer, StarterPack và Lighting; giữ lại các tài nguyên không liên quan.
