@@ -34,3 +34,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Chạy `rokit add rojo-rbx/rojo` trong thư mục dự án; xác nhận tin cậy gói, nhưng Rokit báo chưa tìm thấy manifest và yêu cầu chạy `rokit init` tại thư mục gốc.
 
 **Trợ lý:** Giải thích dự án chưa có manifest Rokit; hướng dẫn chạy `rokit init`, sau đó thêm gói Rojo, cài đặt và kiểm tra phiên bản. Chưa thực hiện hoặc xác nhận các lệnh này trên máy người dùng.
+
+
+### 2026-12-29 15:19:58 (UTC+07:00)
+
+**Người dùng:** Đã chạy `rokit init` thành công, thêm Rojo phiên bản 7.8.1, chạy `rokit install` thành công và xác nhận `rojo --version` trả về `Rojo 7.8.1`.
+
+**Trợ lý:** Xác nhận CLI Rojo đã cài thành công. Hướng dẫn bước kế tiếp cài plugin bằng `rojo plugin install` trong thư mục dự án, dựa trên tài liệu chính thức Rojo; sau đó mới khởi động server và kết nối Roblox Studio.
