@@ -128,3 +128,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Yêu cầu tiếp tục phát triển game và đọc/nạp lại `CHAT_LOG.md` từ nhánh `main` của repository `028riu/MILITARY-REALISTIC-WARFARE`.
 - **Trợ lý:** Đã tải và đọc nội dung `CHAT_LOG.md` trên `main`. Khôi phục ngữ cảnh thiết lập Rojo 7.8.1, cấu hình chỉ ánh xạ ReplicatedStorage/ServerScriptService/StarterPlayer, cấu trúc place zombie cũ, cảnh báo Infinite yield, yêu cầu xóa tài nguyên zombie và định hướng game sinh tồn kiểu DROPZONE. Nhật ký hiện chưa xác nhận người dùng đã thực thi lệnh xóa tài nguyên; chỉ ghi nhận trợ lý đã cung cấp lệnh. Cần xác minh trạng thái Studio trước khi dựa vào giả định rằng place đã được dọn sạch.
+
+
+### 2026-12-29 15:52 (UTC+07:00) — Nạp lại nhật ký dự án
+
+- **Người dùng:** Yêu cầu tiếp tục công việc và nạp nội dung `CHAT_LOG.md` từ nhánh `main` của repository `028riu/MILITARY-REALISTIC-WARFARE`.
+- **Trợ lý:** Đã đọc toàn bộ nhật ký hiện có. Khôi phục ngữ cảnh về Rojo 7.8.1, cấu hình ánh xạ hiện tại, place zombie cũ đã được yêu cầu dọn, và định hướng phát triển game sinh tồn lấy cảm hứng từ DROPZONE. Bước kế tiếp được đề xuất là dựng blockout bản đồ và hệ thống vòng trận; chưa chỉnh sửa mã nguồn hoặc place trong lượt này.
