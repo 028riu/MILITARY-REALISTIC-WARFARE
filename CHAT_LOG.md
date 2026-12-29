@@ -55,3 +55,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Chạy `rojo serve` thành công trong thư mục repository; terminal xác nhận Rojo server đang lắng nghe tại `localhost:34872`.
 
 **Trợ lý:** Xác nhận server đã chạy. Hướng dẫn quay lại Roblox Studio và nhấn Connect trong plugin Rojo với localhost:34872; giữ PowerShell mở và báo lại trạng thái kết nối. Nhắc rằng cấu hình hiện tại không ánh xạ Workspace, nên các đối tượng Workspace như ZombieMap không nằm trong phạm vi đồng bộ của cấu hình Rojo này.
+
+
+### 2026-12-29 15:24:19 (UTC+07:00)
+
+**Người dùng:** Xác nhận đã chấp nhận danh sách file trong plugin; Rojo 7.8.1 hiện tên dự án MILITARY-REALISTIC-WARFARE, trạng thái kết nối localhost:34872 và nút Disconnect.
+
+**Trợ lý:** Xác nhận plugin đã kết nối thành công với Rojo server. Giải thích bước tiếp theo là kiểm tra các script trong Explorer dưới ReplicatedStorage, ServerScriptService và StarterPlayer; lưu ý các script đang được quản lý từ thư mục src và thay đổi trong Studio có thể bị ghi đè bởi lần đồng bộ từ file. Yêu cầu gửi ảnh/cây Explorer để xác minh ánh xạ trước khi chỉnh sửa hoặc mở rộng dự án.
