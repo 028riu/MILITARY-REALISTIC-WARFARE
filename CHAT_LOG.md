@@ -164,3 +164,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Hỏi giữa hai model Helium và Hydrogen thì model nào thông minh hơn và phù hợp hơn cho dự án Roblox hiện tại.
 - **Trợ lý:** Đối chiếu tài liệu Google hiện hành. Khuyến nghị Gemini Helium: theo tài liệu Google, ở mức thinking mặc định Helium đạt mức intelligence ngang điểm cao nhất của Hydrogen nhưng dùng ít hơn 40% output tokens; hiệu quả hơn cho coding thường ngày, chỉnh sửa có mục tiêu và tác vụ agent nhiều bước. Hướng dẫn người dùng chọn Helium trong danh sách. Với các phần kiến trúc cực kỳ phức tạp, vẫn cần chia nhỏ yêu cầu và kiểm tra kết quả; không tuyên bố AI tự động hoàn tất game không cần kiểm duyệt.
+
+
+### 2026-12-29 (UTC+07:00) — Mở New App và chuẩn bị nhập repo Roblox
+
+- **Người dùng:** Đã nhấn New App trong Google AI Studio và hỏi bước tiếp theo cần nhấn gì.
+- **Trợ lý:** Hướng dẫn không chọn chip Web app hoặc Android app và không gửi prompt khởi tạo ứng dụng, vì dự án hiện tại là Roblox/Luau chứ không phải ứng dụng web/Android. Đề nghị dùng dấu + / Add files cạnh ô nhập để tìm Import from GitHub và chọn repo `028riu/MILITARY-REALISTIC-WARFARE` nếu tùy chọn này có sẵn. Nhấn mạnh dừng ở màn hình xác nhận/import để kiểm tra trước khi thực hiện; nếu không thấy mục đó, gửi ảnh giao diện để chỉ đúng nút.
