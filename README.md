@@ -5,12 +5,15 @@ A Roblox military-themed team objective experience built with Luau.
 ## Project status
 **Foundation / Phase 1.** This repository contains the first playable systems scaffold: team setup, round state, objective capture, and a minimal HUD. It is not a finished game yet.
 
-## Studio setup (no Rojo required)
-1. Open Roblox Studio and create a new **Baseplate** experience.
-2. In Explorer, create the folders and scripts shown in the repository tree.
-3. Paste each Luau file into a Script, LocalScript, or ModuleScript matching its path.
-4. Keep server code in ServerScriptService, shared modules/remotes in ReplicatedStorage, and the HUD LocalScript in StarterPlayerScripts.
-5. Press **Play** to test with one player. Use **Test > Start** with 2+ players to test team objectives.
+## Studio setup with Rojo
+1. Install the Rojo command-line tool on Windows using the [official installation guide](https://rojo.space/docs/installation/).
+2. Install the matching Rojo 7 plugin in Roblox Studio (Plugins tab / Creator Store), or run `rojo plugin install` after the CLI is installed.
+3. Clone this repository to your PC with `git clone https://github.com/028riu/MILITARY-REALISTIC-WARFARE.git`.
+4. Open a terminal in the cloned folder and run `rojo serve`.
+5. In Roblox Studio, open a Baseplate, open the Rojo plugin, and connect to the local server.
+6. Press **Play** to test with one player. Use **Test > Start** with 2+ players to test team objectives.
+
+The `default.project.json` file maps the repository's `src` folders into the matching Roblox services. Rojo syncs source files from your PC into Studio; Git is used separately to pull/push repository changes. Studio does not automatically sync directly with GitHub.
 
 ## Repository layout
 ```
