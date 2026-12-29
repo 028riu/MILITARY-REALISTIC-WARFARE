@@ -69,3 +69,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Bổ sung cây đối tượng Roblox hiện tại: Workspace có Camera, Terrain, ZombieMap (gồm Checkpoint, HiddenSpawn, Villa), SpawnLocation và Baseplate; đồng thời liệt kê các dịch vụ cấp cao như Players, Lighting, ReplicatedStorage, ServerScriptService, StarterGui, StarterPlayer, Teams, SoundService và TextChatService. Yêu cầu đọc lại CHAT_LOG.md để nạp ngữ cảnh trước khi trả lời.
 
 **Trợ lý:** Đã đọc lại toàn bộ nhật ký. Xác nhận danh sách người dùng gửi là cây đối tượng hiện có trong Roblox Studio, không phải danh sách file Luau do Rojo ánh xạ. Giải thích cấu hình hiện tại chỉ ánh xạ ReplicatedStorage, ServerScriptService và StarterPlayer; Workspace và bản đồ ZombieMap chưa được đưa vào Rojo. Đề xuất kiểm tra cấu trúc script đã đồng bộ trước, sau đó mới quyết định cách đưa Workspace/map vào quản lý mà không làm mất nội dung hiện có.
+
+
+### 2026-12-29 15:26 (UTC+07:00)
+
+**Người dùng:** Gửi danh sách các đối tượng đang thấy trong Explorer gồm Workspace, Camera, Terrain, ZombieMap (Checkpoint, HiddenSpawn, Villa), SpawnLocation, Baseplate và các service Roblox; yêu cầu đọc lại `CHAT_LOG.md` trên nhánh `main` để nạp lại ngữ cảnh dự án.
+
+**Trợ lý:** Đã đọc lại nhật ký và kiểm tra cấu hình Rojo cùng các tệp Luau hiện có trên GitHub. Xác nhận Rojo chỉ ánh xạ `ReplicatedStorage`, `ServerScriptService` và `StarterPlayer`, không ánh xạ `Workspace`; vì vậy bản đồ ZombieMap hiện có trong Studio không bị cấu hình Rojo quản lý. Hướng dẫn mở rộng ba service được ánh xạ để xác minh các thư mục và script đã đồng bộ trước khi phát triển tiếp.
