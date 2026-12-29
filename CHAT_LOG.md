@@ -20,3 +20,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Xác nhận tiếp tục công việc đã tạm dừng sau khi tạo file nhật ký; ngữ cảnh hiện tại là thiết lập Rojo cho dự án Roblox.
 
 **Trợ lý:** Tiếp tục từ bước tải repository về máy Windows. Hướng dẫn người dùng clone repository, xác nhận thư mục đã có, rồi mới cài Rojo bằng Rokit; thực hiện từng bước và chờ kết quả trước khi chuyển bước tiếp theo.
+
+
+### 2026-12-29 15:17:54 (UTC+07:00)
+
+**Người dùng:** Đã clone thành công repository `028riu/MILITARY-REALISTIC-WARFARE` vào `C:\Users\Kiều Lâm Hoàng\MILITARY-REALISTIC-WARFARE`; lệnh `ls` xác nhận có thư mục `src`, `.gitignore`, `default.project.json` và `README.md`.
+
+**Trợ lý:** Xác nhận bước clone thành công và hướng dẫn thêm Rojo vào cấu hình Rokit, sau đó cài công cụ bằng `rokit add rojo-rbx/rojo` và `rokit install`. Chờ kết quả để kiểm tra phiên bản Rojo trước khi cài plugin Roblox Studio.
