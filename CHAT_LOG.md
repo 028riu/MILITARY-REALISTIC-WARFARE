@@ -170,3 +170,9 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 
 - **Người dùng:** Đã nhấn New App trong Google AI Studio và hỏi bước tiếp theo cần nhấn gì.
 - **Trợ lý:** Hướng dẫn không chọn chip Web app hoặc Android app và không gửi prompt khởi tạo ứng dụng, vì dự án hiện tại là Roblox/Luau chứ không phải ứng dụng web/Android. Đề nghị dùng dấu + / Add files cạnh ô nhập để tìm Import from GitHub và chọn repo `028riu/MILITARY-REALISTIC-WARFARE` nếu tùy chọn này có sẵn. Nhấn mạnh dừng ở màn hình xác nhận/import để kiểm tra trước khi thực hiện; nếu không thấy mục đó, gửi ảnh giao diện để chỉ đúng nút.
+
+
+### 2026-12-29 (UTC+07:00) — Kiểm tra workspace Google AI Studio sau khi import repo
+
+- **Người dùng:** Gửi liên kết tab Google AI Studio `MILITARY-REALISTIC-WARFARE` để trợ lý kiểm tra trạng thái workspace.
+- **Trợ lý:** Đọc nội dung tab đang mở. Xác nhận AI Studio đã import repo `028riu/MILITARY-REALISTIC-WARFARE`, hiển thị thông báo import sẵn sàng và đã tạo một mô phỏng web React/Vite trên port 3000 vì dự án gốc là Roblox Luau/Rojo không thể chạy trực tiếp trong trình duyệt. Mô phỏng gồm bản đồ đảo top-down 2.5D, dữ liệu cấu hình và mô phỏng một số logic team/round/objective/HUD; AI Studio ghi rõ chưa có Roblox 3D engine, multiplayer/RemoteEvents thật, physics/avatar Roblox hay Rojo Studio sync. Tab có nút Sync to GitHub; trợ lý khuyến nghị chưa nhấn để tránh ghi các thay đổi AI Studio vào repo chính trước khi người dùng xem xét. Giao diện có thông báo dev server didn't start nhưng phần log phía dưới cho thấy Vite đã sẵn sàng ở port 3000 và đã CONNECTED; cần kiểm tra Preview thực tế nếu muốn xác nhận hiển thị. Chưa gửi prompt mới và chưa đồng bộ GitHub.
