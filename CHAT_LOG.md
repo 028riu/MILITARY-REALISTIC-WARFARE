@@ -41,3 +41,10 @@ Mục đích: lưu tóm tắt nội dung trao đổi về dự án, gồm ý ng�
 **Người dùng:** Đã chạy `rokit init` thành công, thêm Rojo phiên bản 7.8.1, chạy `rokit install` thành công và xác nhận `rojo --version` trả về `Rojo 7.8.1`.
 
 **Trợ lý:** Xác nhận CLI Rojo đã cài thành công. Hướng dẫn bước kế tiếp cài plugin bằng `rojo plugin install` trong thư mục dự án, dựa trên tài liệu chính thức Rojo; sau đó mới khởi động server và kết nối Roblox Studio.
+
+
+### 2026-12-29 15:22:45 (UTC+07:00)
+
+**Người dùng:** Xác nhận đã thấy plugin Rojo 7.8.1 trong Roblox Studio; giao diện plugin hiển thị localhost, cổng 34872 và nút Connect. Gửi cây Explorer hiện tại gồm Workspace, Camera, Terrain, ZombieMap, Checkpoint, HiddenSpawn, Villa và SpawnLocation.
+
+**Trợ lý:** Hướng dẫn bước tiếp theo là khởi động Rojo server từ thư mục repository bằng `rojo serve`, giữ cửa sổ PowerShell mở, rồi nhấn Connect trong plugin Roblox Studio để kết nối tới localhost:34872. Chưa xác nhận kết nối đã thành công.
