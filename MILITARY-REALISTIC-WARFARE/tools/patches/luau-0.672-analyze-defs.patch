@@ -1,0 +1,49 @@
+diff --git a/CLI/src/Analyze.cpp b/CLI/src/Analyze.cpp
+index fdd8df3..ddaeead 100644
+--- a/CLI/src/Analyze.cpp
++++ b/CLI/src/Analyze.cpp
+@@ -334,6 +334,7 @@ int main(int argc, char** argv)
+ 
+     ReportFormat format = ReportFormat::Default;
+     Luau::Mode mode = Luau::Mode::Nonstrict;
++    std::vector<std::string> defFiles;
+     bool annotate = false;
+     int threadCount = 0;
+     std::string basePath = "";
+@@ -359,6 +360,8 @@ int main(int argc, char** argv)
+             threadCount = int(strtol(argv[i] + 2, nullptr, 10));
+         else if (strncmp(argv[i], "--logbase=", 10) == 0)
+             basePath = std::string{argv[i] + 10};
++        else if (strncmp(argv[i], "--defs=", 7) == 0)
++            defFiles.push_back(std::string{argv[i] + 7});
+     }
+ 
+ #if !defined(LUAU_ENABLE_TIME_TRACE)
+@@ -397,6 +400,27 @@ int main(int argc, char** argv)
+     }
+ 
+     Luau::registerBuiltinGlobals(frontend, frontend.globals);
++    for (const std::string& def : defFiles)
++    {
++        std::optional<std::string> src = readFile(def);
++        if (!src)
++        {
++            fprintf(stderr, "Cannot read definition file %s\n", def.c_str());
++            return 1;
++        }
++        Luau::LoadDefinitionFileResult res = frontend.loadDefinitionFile(frontend.globals, frontend.globals.globalScope, *src, def, false);
++        if (!res.success)
++        {
++            fprintf(stderr, "Failed to load definition file %s\n", def.c_str());
++            for (const auto& err : res.parseResult.errors)
++                fprintf(stderr, "  %s:%d: %s\n", def.c_str(), err.getLocation().begin.line + 1, err.getMessage().c_str());
++            if (res.module)
++                for (const auto& err : res.module->errors)
++                    fprintf(stderr, "  %s:%d: %s\n", def.c_str(), err.location.begin.line + 1,
++                        Luau::toString(err, Luau::TypeErrorToStringOptions{frontend.fileResolver}).c_str());
++            return 1;
++        }
++    }
+     Luau::freeze(frontend.globals.globalTypes);
+ 
+ #ifdef CALLGRIND
